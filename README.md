@@ -1,1 +1,1 @@
-This repo is c=for caresync project
+This repo is for caresync project
